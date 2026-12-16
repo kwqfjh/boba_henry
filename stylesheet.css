@@ -1,0 +1,22 @@
+img {
+  width: 50%;
+}
+
+body {
+  text-align: center;
+  font-family: "Oxanium", sans-serif;
+  background-color: black;
+  color: white;
+}
+
+h1 {
+  color: rgb(139, 11, 11);
+}
+
+h2 {
+  color: rgb(139, 11, 11);
+}
+
+strong {
+  color: red;
+}
